@@ -6,7 +6,7 @@
       "name": "website",
       "dependencies": {
         "@fontsource/fira-code": "^5.3.0",
-        "@fontsource/iosevka-aile": "^5.3.0",
+        "@fontsource/iosevka-aile": "^5.3.1",
         "@fontsource/iosevka-etoile": "^5.3.0",
         "@fontsource/newsreader": "^5.3.0",
         "@iarna/toml": "^2.2.5",
@@ -60,7 +60,7 @@
 
     "@fontsource/fira-code": ["@fontsource/fira-code@5.3.0", "", {}, "sha512-EJL968RJRkakubAj/coU8pSUaeTE5UNoRjtzAr6kGiSZ3jWuN8/AKWHwym/PFUaQL1q7IL/H+EXs4358YhrTBQ=="],
 
-    "@fontsource/iosevka-aile": ["@fontsource/iosevka-aile@5.3.0", "", {}, "sha512-XwbV3etYsHR0WZlMRJ4sXKdPSE764dQaC9lrM5qoN/yCd2BDbT8WDCJldTflOT0wbCDzS8VKll+oyTgfSgmG6g=="],
+    "@fontsource/iosevka-aile": ["@fontsource/iosevka-aile@5.3.1", "", {}, "sha512-QT7D18oUg+TueEDHfebYW4v9qJGxMrqE2Mw7azUPxhC9XJcQ/SpLVrN5YugM+0ez9hg7cVOXFMbRo0gyXHI3OA=="],
 
     "@fontsource/iosevka-etoile": ["@fontsource/iosevka-etoile@5.3.0", "", {}, "sha512-fuUgKPpwQxNghd3tak28lfwAOLd7wI7A9Bttx+BuKCqV9IBYA469dMQAVAnDnzxBC5xItASAJvEfMlvn51PfWQ=="],
 
