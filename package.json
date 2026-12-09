@@ -25,7 +25,7 @@
     "sharp"
   ],
   "dependencies": {
-    "@fontsource/fira-code": "^5.3.0",
+    "@fontsource/fira-code": "^5.3.1",
     "@fontsource/iosevka-aile": "^5.3.0",
     "@fontsource/iosevka-etoile": "^5.3.0",
     "@fontsource/newsreader": "^5.3.0",
